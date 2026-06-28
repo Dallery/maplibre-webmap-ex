@@ -1,0 +1,22 @@
+{
+  "name": "Webmap-maplibre-ex",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "@types/geojson": "^7946.0.16",
+    "typescript": "~6.0.2",
+    "vite": "^8.0.12"
+  },
+  "dependencies": {
+    "@tailwindcss/vite": "^4.3.1",
+    "daisyui": "^5.5.23",
+    "maplibre-gl": "^5.24.0",
+    "tailwindcss": "^4.3.1"
+  }
+}
